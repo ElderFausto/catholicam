@@ -16,13 +16,14 @@ const Search = () => {
 
   return (
     <div className={styles.search_container}>
-      <h1>Non inveni: {search}</h1>
-      <div className="post-list">
+      <p className={styles.eyebrow}>Resultados da busca</p>
+      <h1>“{search}”</h1>
+      <div className={styles.post_list}>
         {posts && posts.length === 0 && (
           <>
-            <p>Non inveni.</p>
+            <p className={styles.empty_state}>Nenhuma publicação encontrada.</p>
             <Link to="/" className="btn btn-dark">
-              Revenite
+              Voltar ao início
             </Link>
           </>
         )}
