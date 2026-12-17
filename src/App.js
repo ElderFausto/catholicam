@@ -1,5 +1,5 @@
 import * as React from "react";
-import { Routes, Route, Link, BrowserRouter, Navigate } from "react-router-dom";
+import { Routes, Route, Navigate } from "react-router-dom";
 import "./App.css";
 
 import { onAuthStateChanged } from "firebase/auth";
